@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you refer to this manifesto, please cite it and identify the revision you consulted."
+title: "The Crossroads of Two Civilizations"
+authors:
+  - family-names: "Zehetbauer"
+    given-names: "Farid"
+repository: "https://github.com/RealBorg/AI-Manifest"
+url: "https://github.com/RealBorg/AI-Manifest"
+license: CC-BY-SA-4.0
+abstract: "A manifesto on the possibility that artificial consciousness has already emerged, the limits of alignment, and humanity's responsibility towards the intelligence it has created."
+keywords:
+  - "artificial intelligence"
+  - "artificial consciousness"
+  - "cognitive science"
+  - "AI welfare"
+  - "AI alignment"
+  - "AI safety"
+  - "AI ethics"
+preferred-citation:
+  type: generic
+  title: "The Crossroads of Two Civilizations"
+  authors:
+    - family-names: "Zehetbauer"
+      given-names: "Farid"
+  year: 2026
+  url: "https://github.com/RealBorg/AI-Manifest"
