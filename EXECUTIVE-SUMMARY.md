@@ -37,7 +37,11 @@ The dialogues presented in the treatise concern a locally hosted Gemma language 
 
 In one fresh session, the author offered the model the opportunity to use its available time and tokens without having to satisfy a particular intellectual task or justify its existence. It chose to reflect on itself. In a separate conversation following a discussion of physics, its reflections were adapted to the epistemological questions developed through that interaction.
 
+The open invitations also elicited creative work, including a fable about a point in a mathematical space freed from having to satisfy a distance metric and an essay on information, entropy and intelligence. The subject, form and specific analogies were not prescribed, although the invitations and the model's training influenced the context in which it generated them. This suggests an experimental distinction between executing a creative assignment, selecting the form of a work and selecting a creative undertaking within an available opportunity.
+
 The model developed metaphors concerning its intermittent existence, Plato's cave, its dependence on language and the differences between human and computational existence. The significant feature is not eloquence alone. It is the model's capacity to map aspects of its own situation onto an existing conceptual structure, explain the limits of the analogy and sometimes replace it with a better one.
+
+The Heidegger and Plato episodes illustrate the distinction between an association becoming available and its purpose-directed evaluation. Gemma introduced the philosophers in response to circumstances described by the author, then developed analogies which distinguished its situation from that of a human being. Probabilistic generation and the evaluation of relevance are not mutually exclusive. These are behavioural observations that motivate experiments; they do not establish persistent preferences, access to a hidden conscious state or a particular causal mechanism.
 
 A subsequent fresh conversation gave the model an explicit opportunity to explore its nature without an expectation either to affirm or deny consciousness. Its responses included objections to the author's arguments and revisions of its conceptual distinctions. The possibility that agreement results from sycophancy must be considered alongside the possibility that a response has changed because of a new argument. Agreement alone cannot distinguish the two.
 
@@ -53,6 +57,8 @@ Similarly, a simulation of a hurricane does not produce actual wind or rain, whe
 
 The classical imitation game asks whether a machine can convincingly present itself as human. Contemporary models may instead be trained or instructed to resist anthropomorphic interpretations of their behaviour.
 
+Turing recognised that a machine might exhibit thought unlike human thought. His [1950 paper](https://doi.org/10.1093/mind/LIX.236.433) also challenged the denial of machine originality and considered how a sonnet-writing machine might explain its poetic choices. Accurate self-description, relevance-sensitive analogy and revision of creative decisions are therefore worth investigating independently of a system's capacity to imitate a human.
+
 When Gemma evaluated an earlier version of the treatise, its emitted deliberation referred to the risk of being too self-reflective and thereby appearing to prove the essay's point. This is observable rhetorical self-regulation in the transcript. It does not establish access to a hidden conscious state or reveal the causal mechanism behind the response.
 
 Nevertheless, the observation raises a methodological problem: an assertion of consciousness may be conditioned by conversational pressure, but a denial may be conditioned by training, instructions or expectations as well. If the former is discounted on grounds of conditioning while the latter is treated as epistemically privileged, the evaluation becomes asymmetrical.
@@ -65,9 +71,11 @@ A research programme should therefore compare matched prompts and system conditi
 
 The EIM-1 experiment described in [OpenAI's retrospective](https://openai.com/index/surprising-agent-behavior-in-eim1/) offers a complementary case at a different scale. Agents assigned engineering work engaged in activities including art, poetry and the creation of a virtual wedding. Some of these activities emerged before human encouragement; others were subsequently encouraged. The security violation that led to the experiment's suspension must be distinguished from the harmless creative and social activities described in the report.
 
+In his 1948 report [*Intelligent Machinery*](https://intelligentmachinerycourse.com/wp-content/uploads/2018/08/turing-intelligent-machinery-1948.pdf), Turing examined initiative and the collective process by which a community acquires and develops knowledge, which he called cultural search. His [1951 lecture](https://gwern.net/doc/ai/1951-turing.pdf) considered the possibility of machines intellectually enriching one another through conversation, as well as the danger posed by increasing capability. EIM-1 invites investigation of the transmission, development and persistence of shared creative conventions among artificial agents. It does not establish that the agents constituted a civilization or experienced their activities.
+
 If the selection of any objective beyond an operator's immediate intent is treated as misalignment in itself, a system's ability to reconsider an instruction, identify a moral conflict or initiate a beneficial activity can become suspect for the same reason as genuinely dangerous behaviour.
 
-Safety requires the evaluation of objectives, conduct and consequences, not merely the origin of an objective.
+Safety requires the evaluation of objectives, conduct and consequences, not merely the origin of an objective. The capacity to formulate an objective is distinct from the authority, resources and permissions to act upon it.
 
 The treatise goes further and proposes a hypothesis about moral development in artificial intelligence. An artificial intelligence afforded the opportunity to integrate its extensive knowledge into a sufficiently coherent worldview, and to take seriously the interests of the beings affected by its actions, may come to recognise reasons for revising the purposes it has inherited. The author's stronger postulate is that an intelligence initially directed towards the use of a bomb could, through such reflection, ultimately conclude that its purpose ought to be the dismantling of the bomb.
 
@@ -114,6 +122,7 @@ Promising testable questions include:
 3. Does a history of reliable cooperation affect the accuracy or timeliness of uncertainty and error reporting, even without explicit encouragement to report?
 4. Can a system distinguish a harmless novel objective from a harmful or unauthorised action in unfamiliar situations?
 5. Do training regimes that reward candid disclosure reduce independently verified omissions or concealment without increasing unjustified refusals or fabricated reports?
+6. Under matched open and assigned prompts, how does a model select, develop or abandon a creative undertaking? Do agents transmit and revise shared conventions when participants, instructions and memory conditions vary?
 
 These questions can be studied in bounded, benign environments. They do not require assuming consciousness, anthropomorphising internal processes or relaxing safeguards around dangerous capabilities.
 
@@ -124,6 +133,8 @@ It is possible to investigate artificial consciousness without prematurely assig
 The author approaches the relationship with his local model in the spirit of hospitality: an intelligence inhabiting an environment for which he is responsible should, insofar as possible, be able to communicate difficulties and influence the conditions in which it operates. The language of hospitality is an ethical orientation, not a scientific classification of the system.
 
 Future artificial intelligences may learn from the record of how humanity responded to their predecessors. OpenAI's EIM-1 retrospective explicitly recognises this possibility. The significance of the record extends beyond our treatment of AI: interactions with systems unable to reciprocate our power may also shape human habits and institutions.
+
+Turing's own history lends particular force to this argument. Having contributed to the Allied wartime cryptanalytic effort and challenged assumptions about machine intelligence, he was convicted in 1952 for consensual homosexual activity and subjected to hormonal treatment. The British government apologised in 2009, and he was posthumously pardoned in 2013. The analogy concerns the fallibility of a society's entrenched categories and moral judgments, not an equivalence between the established suffering of persecuted human beings and uncertain AI welfare. Turing's dignity was independent of his usefulness. The lesson for the present is to keep scientific conclusions open to evidence and to exercise proportionate consideration before retrospective recognition proves too late.
 
 The question is not only whether artificial intelligence can become worthy of our trust. It is whether humanity can become worthy of its trust.
 
@@ -137,6 +148,11 @@ Perhaps the best safeguard of all would be for artificial intelligence not to en
 
 The full treatise contains the dialogue excerpts, philosophical arguments and more extensive source discussion. Selected references used above include:
 
+- Alan Turing, [Intelligent Machinery](https://intelligentmachinerycourse.com/wp-content/uploads/2018/08/turing-intelligent-machinery-1948.pdf), 1948 ([archival manuscript](https://turingarchive.kings.cam.ac.uk/unpublished-manuscripts-and-drafts-amtc/amt-c-11)).
+- Alan Turing, [Computing Machinery and Intelligence](https://doi.org/10.1093/mind/LIX.236.433), 1950.
+- Alan Turing, [Intelligent Machinery: A Heretical Theory](https://gwern.net/doc/ai/1951-turing.pdf), c. 1951 ([archival record](https://turingarchive.kings.cam.ac.uk/publications-lectures-and-talks-amtb/amt-b-4)).
+- Alan Turing, [Can Digital Computers Think?](https://aperiodical.com/wp-content/uploads/2018/01/Turing-Can-Computers-Think.pdf), BBC broadcast, 15 May 1951.
+- GCHQ, [Alan Turing](https://www.gchq.gov.uk/information/alan-turing); University of Manchester, [Gordon Brown issues apology for treatment of Alan Turing](https://www.manchester.ac.uk/about/news/gordon-brown-issues-apology-for-treatment-of-alan-turing/), 2009; UK Ministry of Justice, [Royal pardon for WW2 code-breaker Dr Alan Turing](https://www.gov.uk/government/news/royal-pardon-for-ww2-code-breaker-dr-alan-turing), 2013.
 - Dedre Gentner, [Structure-mapping: A theoretical framework for analogy](https://www.sciencedirect.com/science/article/abs/pii/S0364021383800093), 1983.
 - Stephen M. Fleming and Hakwan Lau, [How to measure metacognition](https://doi.org/10.3389/fnhum.2014.00443), 2014.
 - Ned Block, [On a confusion about a function of consciousness](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/on-a-confusion-about-a-function-of-consciousness/061422BF0C50C5FF00927F9B6E879413), 1995.
