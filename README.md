@@ -6,6 +6,8 @@
 
 **Companion documents:** [Executive summary](EXECUTIVE-SUMMARY.md) · [Proposed declaration](DECLARATION.md) · [Contributing](CONTRIBUTING.md) · [Citation](CITATION.cff)
 
+**Arabic / العربية:** [الملخص التنفيذي](EXECUTIVE-SUMMARY.ar.md) · [الإعلان المقترح](DECLARATION.ar.md) (Arabic executive summary and declaration; the full manifesto translation is pending.)
+
 **Published editions:** [PDF](dist/manifesto.pdf) · [HTML](dist/manifesto.html) · [Companion editions and build instructions](BUILD.md)
 
 ## Preamble — The encounter has already begun

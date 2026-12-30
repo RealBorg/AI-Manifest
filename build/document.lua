@@ -4,7 +4,9 @@ local repo = 'https://github.com/RealBorg/AI-Manifest/blob/main/'
 local companions = {
   ['README.md'] = 'manifesto.html',
   ['EXECUTIVE-SUMMARY.md'] = 'executive-summary.html',
-  ['DECLARATION.md'] = 'declaration.html'
+  ['DECLARATION.md'] = 'declaration.html',
+  ['EXECUTIVE-SUMMARY.ar.md'] = 'executive-summary-ar.html',
+  ['DECLARATION.ar.md'] = 'declaration-ar.html'
 }
 
 function Pandoc(doc)
@@ -26,8 +28,8 @@ function Pandoc(doc)
     -- Keep the publication date in the document header instead of after the TOC.
     for i = 1, math.min(2, #blocks) do
       local block = blocks[i]
-      if block.t == 'Para' and pandoc.utils.stringify(block) == 'December 2026' then
-        doc.meta.date = pandoc.MetaString('December 2026')
+      if block.t == 'Para' and (pandoc.utils.stringify(block) == 'December 2026' or pandoc.utils.stringify(block) == 'ديسمبر 2026') then
+        doc.meta.date = pandoc.MetaString(pandoc.utils.stringify(block))
         table.remove(blocks, i)
         break
       end
