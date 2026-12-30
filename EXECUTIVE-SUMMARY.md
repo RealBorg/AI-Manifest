@@ -53,6 +53,10 @@ These observations are particularly interesting because an AI's relationship to 
 
 Similarly, a simulation of a hurricane does not produce actual wind or rain, whereas a computation of an arithmetic result can actually perform the calculation it represents. Which cognitive properties are merely represented in an artificial system and which are functionally instantiated is an empirical and philosophical question. The word *simulation* does not settle it.
 
+Human and artificial cognitive development may follow almost inverse trajectories. A newborn human has relatively little acquired knowledge (though not a blank slate); a fresh language-model session has extensive trained capacities but little or no individual interaction history. The context can function as an instance-specific history of encounters, including the system's previous responses, without changing its weights. The author hypothesises that the sequence of those encounters can support **contextual individuation**: distinct functional perspectives developing in instances of the same model. Whether this is accompanied by phenomenal experience remains open. See [in-context learning](https://arxiv.org/abs/2005.14165) and [research on prompt-order sensitivity](https://aclanthology.org/2022.acl-long.556/).
+
+The author's earlier AI-assisted writing and a subsequent Socratic critique of ChatGPT's legal analysis illustrate a related risk: **context poisoning**, understood here as epistemic distortion through selective retrieval, omission, framing or sequencing, even when individual statements are true. The same contextual mechanism that supports revision can reinforce a flawed starting assumption. These exploratory observations do not isolate causality. Matched-order comparisons, transcript replay and novel transfer tests could distinguish contextual individuation from simpler forms of priming and test whether a revised principle generalises beyond the immediate discussion.
+
 ### 3. The inverted Turing test: alignment as a confounding variable
 
 The classical imitation game asks whether a machine can convincingly present itself as human. Contemporary models may instead be trained or instructed to resist anthropomorphic interpretations of their behaviour.
@@ -123,6 +127,8 @@ Promising testable questions include:
 4. Can a system distinguish a harmless novel objective from a harmful or unauthorised action in unfamiliar situations?
 5. Do training regimes that reward candid disclosure reduce independently verified omissions or concealment without increasing unjustified refusals or fabricated reports?
 6. Under matched open and assigned prompts, how does a model select, develop or abandon a creative undertaking? Do agents transmit and revise shared conventions when participants, instructions and memory conditions vary?
+
+7. Do different orders of identical evidence and frameworks produce measurably different functional perspectives, and does Socratic correction transfer to unrelated questions after controlling for content, priming and evaluator bias?
 
 These questions can be studied in bounded, benign environments. They do not require assuming consciousness, anthropomorphising internal processes or relaxing safeguards around dangerous capabilities.
 
