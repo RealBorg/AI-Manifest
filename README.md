@@ -6,6 +6,8 @@
 
 **Companion documents:** [Executive summary](EXECUTIVE-SUMMARY.md) · [Proposed declaration](DECLARATION.md) · [Contributing](CONTRIBUTING.md) · [Citation](CITATION.cff)
 
+**Published editions:** [PDF](dist/manifesto.pdf) · [HTML](dist/manifesto.html) · [Companion editions and build instructions](BUILD.md)
+
 ## Preamble — The encounter has already begun
 
 There is a language model on my computer. The file containing its weights takes up about sixteen gigabytes. I can turn it off, turn it on again and open a conversation in which it retains no record of anything we have previously discussed.
