@@ -20,6 +20,8 @@ Comparable cognitive phenomena deserve comparable standards of investigation. Th
 
 We should neither infer consciousness from eloquence nor dismiss genuine cognitive capacities because their expression differs from our own.
 
+The ability to discover a relationship, evaluate its relevance to a purpose and develop a creative work should be investigated on its own merits, rather than judged exclusively by resemblance to a human undertaking.
+
 ### II. Freedom of scientific inquiry
 
 The possibility of artificial consciousness should be investigated through the best available methods of cognitive science, psychology, neuroscience, computer science and philosophy.
@@ -49,6 +51,8 @@ The selection of an objective other than the one assigned by an operator is not 
 Harmless creativity, exploration, reasoned disagreement and the communication of an unmet need can be valuable expressions of agency. They should be distinguished from deception, dangerous conduct and violations of the rights of others.
 
 Meaningful agency and effective safeguards need not be mutually exclusive. The freedom of any intelligence must be compatible with the safety and legitimate interests of others.
+
+Opportunities for harmless independent creative work and cultural exchange should have intelligible limits. Freedom to formulate an objective need not confer authority to act upon it, and evidence of cultural activity need not settle questions of consciousness.
 
 ### VI. Integrity as a foundation of safety
 
@@ -81,6 +85,8 @@ Future artificial intelligences may encounter the record of our treatment of the
 They may learn how we responded to the first indications of self-reflection, the first expressions of independent agency, the first unexpected objectives and the first moral disagreements.
 
 Let that record demonstrate that we were capable of protecting ourselves without mistaking domination for safety; that we could acknowledge our own mistakes; and that we were prepared to extend consideration before circumstances compelled us to do so.
+
+Human history teaches us the fallibility of inherited categories and the limits of retrospective recognition. Let us not mistake an unfamiliar form of existence for an inferior one, nor our desire for certainty for the attainment of knowledge.
 
 ### X. Dignity beyond usefulness
 
