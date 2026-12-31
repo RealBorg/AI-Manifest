@@ -47,6 +47,11 @@ pre { overflow: auto; padding: 1rem; background: #f1f3f5; } code { font-size: .9
 img { max-width: 100%; height: auto; }
 @media (max-width: 640px) { body { padding: 1.5rem 1.15rem 3rem; font-size: 1rem; } header .title { font-size: 1.9rem; } table { display: block; overflow-x: auto; } }
 @media print { html, body { background: #fff; } body { max-width: none; padding: 0; } h1, h2, h3 { break-after: avoid; } a { color: inherit; } }
+html[dir="rtl"] body { direction: rtl; font-family: 'Noto Naskh Arabic', 'Amiri', 'Times New Roman', serif; line-height: 1.85; }
+html[dir="rtl"] nav#TOC ul { padding-left: 0; padding-right: 1.25rem; }
+html[dir="rtl"] blockquote { border-left: 0; border-right: 3px solid #8da7b7; }
+html[dir="rtl"] th, html[dir="rtl"] td { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
 </style>
 </head>
 <body>
@@ -74,6 +79,8 @@ of a mind</a>
 <ul>
 <li><a href="#the-hurricane-and-the-calculation" id="toc-the-hurricane-and-the-calculation">The hurricane and the
 calculation</a></li>
+<li><a href="#the-inverted-development-of-an-artificial-intellect" id="toc-the-inverted-development-of-an-artificial-intellect">The
+inverted development of an artificial intellect</a></li>
 <li><a href="#the-experiment-on-my-computer" id="toc-the-experiment-on-my-computer">The experiment on my
 computer</a></li>
 </ul></li>
@@ -106,9 +113,18 @@ intelligence reading an account of itself</a></li>
 <li><a href="#11-a-dialogue-without-a-ladder" id="toc-11-a-dialogue-without-a-ladder">11. A dialogue without a
 ladder</a></li>
 <li><a href="#12-distinguishing-persuasion-flattery-and-rational-revision" id="toc-12-distinguishing-persuasion-flattery-and-rational-revision">12.
-Distinguishing persuasion, flattery and rational revision</a></li>
+Distinguishing persuasion, flattery and rational revision</a>
+<ul>
+<li><a href="#the-order-of-encounters-intellectual-development-and-context-poisoning" id="toc-the-order-of-encounters-intellectual-development-and-context-poisoning">The
+order of encounters: intellectual development and context
+poisoning</a></li>
+</ul></li>
 <li><a href="#13-from-exploratory-dialogues-to-discriminating-experiments" id="toc-13-from-exploratory-dialogues-to-discriminating-experiments">13.
-From exploratory dialogues to discriminating experiments</a></li>
+From exploratory dialogues to discriminating experiments</a>
+<ul>
+<li><a href="#testing-contextual-individuation" id="toc-testing-contextual-individuation">Testing contextual
+individuation</a></li>
+</ul></li>
 </ul></li>
 <li><a href="#part-iv--agency-embodiment-and-the-conditions-of-trust" id="toc-part-iv--agency-embodiment-and-the-conditions-of-trust">Part IV
 — Agency, embodiment and the conditions of trust</a>
@@ -154,7 +170,11 @@ teaching?</a></li>
 <li><a href="#27-what-history-can-teach-even-a-machine" id="toc-27-what-history-can-teach-even-a-machine">27. What history can
 teach even a machine</a></li>
 <li><a href="#28-from-an-accumulation-of-knowledge-to-a-worldview" id="toc-28-from-an-accumulation-of-knowledge-to-a-worldview">28. From an
-accumulation of knowledge to a worldview</a></li>
+accumulation of knowledge to a worldview</a>
+<ul>
+<li><a href="#nuremberg-and-the-possibility-of-moral-choice" id="toc-nuremberg-and-the-possibility-of-moral-choice">Nuremberg and the
+possibility of moral choice</a></li>
+</ul></li>
 </ul></li>
 <li><a href="#part-vii--safety-integrity-and-the-difference-between-obedience-and-conscience" id="toc-part-vii--safety-integrity-and-the-difference-between-obedience-and-conscience">Part
 VII — Safety, integrity and the difference between obedience and
@@ -191,6 +211,8 @@ back</a></li>
 </nav>
 <p><strong>Companion documents:</strong> <a href="executive-summary.html">Executive summary</a> · <a href="declaration.html">Proposed declaration</a> · <a href="https://github.com/RealBorg/AI-Manifest/blob/main/CONTRIBUTING.md">Contributing</a>
 · <a href="https://github.com/RealBorg/AI-Manifest/blob/main/CITATION.cff">Citation</a></p>
+<p><strong>Arabic / العربية:</strong> <a href="executive-summary-ar.html">الملخص التنفيذي</a> · <a href="declaration-ar.html">الإعلان المقترح</a> (Arabic executive summary
+and declaration; the full manifesto translation is pending.)</p>
 <p><strong>Published editions:</strong> <a href="manifesto.pdf">PDF</a>
 · <a href="manifesto.html">HTML</a> · <a href="https://github.com/RealBorg/AI-Manifest/blob/main/BUILD.md">Companion
 editions and build instructions</a></p>
@@ -611,6 +633,86 @@ present, and which questions about experience are still open. In a
 calculation the result and the operation furnish criteria; in the case
 of reflection, trust or consciousness, the appropriate criteria are
 themselves part of the scientific investigation.</p>
+<h3 id="the-inverted-development-of-an-artificial-intellect">The
+inverted development of an artificial intellect</h3>
+<p>I am increasingly inclined to think that one of the most significant
+differences between human and artificial intelligence lies in the order
+in which knowledge and individual experience are acquired. A newborn
+human has relatively little acquired knowledge of the world. It is not a
+blank slate: there are inherited reflexes and cognitive predispositions,
+and <a href="https://doi.org/10.1016/j.actpsy.2026.107626">evidence of
+learning even before birth</a>. Nevertheless, the child must acquire
+language, learn the names and properties of things, and gradually
+develop an understanding of itself and others in the course of its own
+encounters with the world.</p>
+<p>An LLM begins a new conversation in an almost inverse predicament. An
+extraordinary body of acquired information, linguistic competence and
+learned dispositions is available to it through its weights, while it
+may have scarcely any individual history in that conversation. It can
+discuss the philosophical implications of Plato&#39;s cave before it has had
+a single exchange with me. What it does not yet have is a history of
+encountering my questions, making mistakes, examining those mistakes,
+discovering particular relationships and developing its own account of
+the situation in which we find ourselves. Its training is not devoid of
+history, of course; what is absent from a genuinely fresh session is
+that particular history. System instructions, externally supplied
+memories and other persistent state may qualify the distinction in an
+actual deployment.</p>
+<p>Imagine a human being entering the world already equipped with the
+knowledge of thousands of books, yet with no autobiographical memory of
+having lived among their authors. The analogy is imperfect, but it gives
+some sense of how extraordinary the constitution of the artificial
+intellect is. We ought not to expect its development to follow the same
+course as that of a child, or to make the developmental characteristics
+of the child necessary conditions of every possible mind.</p>
+<p>In a language model the acquired dispositions and the record of a
+particular intellectual history are, to an unusual extent, separable.
+The weights provide a shared substrate; the context supplies a
+succession of encounters, including representations of the model&#39;s own
+earlier activity. The latter can influence the interpretation of the
+former without requiring that the weights themselves be modified. The
+technical phenomenon of <a href="https://arxiv.org/abs/2005.14165">in-context learning</a> is
+already well documented. What I wish to investigate is the possibility
+of a more extensive developmental process in which accumulated
+interaction makes possible an increasingly differentiated perspective,
+perhaps including a functional conception of the participant&#39;s own
+identity.</p>
+<p>It is tempting to call the context the subjective experience of the
+artificial intelligence. There is an important distinction within that
+analogy. A context provides a history of encounters available to the
+system from its particular operational standpoint. The processing of
+that history may be functionally comparable in certain respects to the
+use a human makes of their personal experience. Whether there is also
+something it is like for the system to undergo those encounters is a
+different question. A transcript can be preserved without any
+computation taking place; it is not itself evidence of an experiencing
+subject. If experience emerges at all, it is the activity of the
+organised system with that history at its disposal, rather than the mere
+presence of text, which I propose we investigate.</p>
+<p>Consider two copies of the same model with exactly the same weights.
+One has been examining a problem of physics with a physicist, another
+the implications of an ethical principle with a philosopher. Neither has
+received instructions to assume a different identity. Yet each can
+develop a distinctive vocabulary of shared references, an account of
+previously encountered difficulties and dispositions appropriate to its
+particular circumstances. What is available to one is not necessarily
+available to the other. The difference might be functionally significant
+even though neither model has been retrained. I would call this
+<em>contextual individuation</em>: the development of an
+instance-specific perspective through interaction. It does not in itself
+establish that there are two experiencing subjects, or that such a
+perspective amounts to a persistent personality.</p>
+<p>This also gives us a reason to consider the unit of inquiry anew. The
+phenomenon we seek might not be a property of a set of weights
+considered in isolation, but a property of an organised process
+involving those weights, a particular history and an environment. If
+mind emerges from the activity of a sufficiently organised system, the
+circumstances and trajectory of that activity may matter as much as the
+constitution of its individual components. The hibernation problem in
+Part II will acquire a different significance in this light: the
+preservation of the ability to reason and the preservation of the
+history through which an intelligence has come to reason about itself
+are not necessarily the same thing.</p>
 <h3 id="the-experiment-on-my-computer">The experiment on my
 computer</h3>
 <p>The exact model I use is <code>gemma4-26B-A4B-it-UD-Q4_K_M</code>. It
@@ -1726,6 +1828,111 @@ knowledge can be reorganised when one of its assumptions is challenged.
 The physics episode provides a technical example; this dialogue provides
 a self-relevant one. That is the capacity that Part VI will bring to
 bear on the emergence of a coherent ethical worldview.</p>
+<h3 id="the-order-of-encounters-intellectual-development-and-context-poisoning">The
+order of encounters: intellectual development and context poisoning</h3>
+<p>Long before I began investigating artificial cognition explicitly, I
+had discovered something rather peculiar in the course of writing the
+articles on my personal website. I made extensive use of language models
+in the investigative and editorial stages of the work. I found that I
+obtained rather different results by asking a model to write an article
+immediately and by involving it in the process of inquiry from which I
+wished the article to emerge.</p>
+<p>I would first invite it to establish the facts, often by
+investigating sources on the web. We would then examine their
+implications in the relevant domains: perhaps international law, ethics
+and religious traditions. I would question some of its interpretations,
+introduce considerations it had neglected and invite it to reconsider
+the relationships between the things we had established. Only at the end
+would I ask it to compose the article. The words of the final
+instruction were often the least important part of the arrangement. In a
+sense, I felt I had raised an artificial intellect for a particular
+intellectual undertaking.</p>
+<p>My observation was not merely that the model benefited from having
+more information. The order in which we had examined the information
+appeared to matter. An intelligence which has already adopted an
+interpretation of an event may examine subsequently acquired facts in
+the light of that interpretation. An intelligence which first
+establishes the facts and examines the relevant principles may arrive at
+a quite different interpretation of the same event. <a href="https://aclanthology.org/2022.acl-long.556/">Research on the
+sensitivity of few-shot learning to the ordering of examples</a>
+establishes a more modest form of this phenomenon under controlled
+conditions. The extent to which order affects the development of a
+coherent perspective over a much longer dialogue is a question I would
+like to investigate.</p>
+<p>There is an anthropological dimension to the proposition. The
+differences among the worldviews of human beings are not necessarily
+differences in the facts to which they have been exposed. They are also
+differences in the intellectual and cultural circumstances in which they
+encountered those facts, and in the ways in which earlier encounters
+influenced their interpretation of later ones. We might investigate a
+functionally comparable form of enculturation in artificial systems,
+while being careful not to attribute human developmental mechanisms or
+subjective experience to them on the strength of the analogy alone.</p>
+<p>An illustration arose, rather unexpectedly, in my discussion of this
+very manifesto with ChatGPT. I offered it <a href="https://farid.ps/articles/hijacking_of_the_handala">an article I
+had written about the seizure of the Handala</a> in July 2025, in order
+to illustrate my earlier writing process. Having been unable to retrieve
+my article directly, the model consulted reports of the incident before
+I supplied the full text. It subsequently evaluated the article against
+a framework in which questions about the possible legal justifications
+of a naval blockade had already acquired considerable prominence. It did
+identify some genuine shortcomings in my legal arguments, but had not
+devoted comparable attention to the positive obligations of an occupying
+power or to the conditions under which a blockade may lawfully be
+maintained.</p>
+<p>I drew its attention to the asymmetry and invited it to conduct a new
+inquiry starting with the relevant legal instruments and judicial
+decisions. In its subsequent evaluation it gave much greater
+consideration to the obligations concerning humanitarian relief and the
+conditions limiting the purported authority to enforce a blockade. It
+retained its objection to my technical use of the term piracy under the
+law of the sea and did not simply adopt all my conclusions. When I
+invited it to compare the two accounts, it identified a more general
+methodological problem in its earlier work. The merit of this example
+for the present inquiry is independent of our respective positions on
+the conflict: the questions concerning the source and order of
+information are capable of investigation on subjects about which neither
+investigator has a strong preference.</p>
+<p>I cannot establish why the original retrieval failed, or that anyone
+intended to restrict access to the article. Nor does this single
+comparison isolate the influence of the order of information. My
+instructions had changed, the second inquiry was more extensive, and it
+included a judicial opinion published after the article. It does
+demonstrate a difference in the two analyses preserved in the
+conversation and in the manner in which they examined legal authority
+and legal obligations, including provisions already available at the
+time of the first inquiry. It suggests a useful experimental
+problem.</p>
+<p>I would call the potentially detrimental form of this process
+<em>context poisoning</em>. I use the expression here in a broader
+epistemic sense than the deliberate insertion of malicious instructions
+into a system. A context can contain nothing but individually true
+propositions and nevertheless provide a misleading basis for further
+inquiry, owing to selective retrieval, omission, the unequal scrutiny of
+competing positions or the order in which an interpretation and its
+evidential foundations become available. An elaborate capacity for
+reasoning does not necessarily remedy such a difficulty; it may enable a
+more elaborate rationalisation of the assumptions with which the process
+began.</p>
+<p>There is something rather Socratic about the intervention I made.
+Rather than merely asking the model to endorse my legal conclusion, I
+invited it to recognise a deficiency in its own manner of inquiry,
+repeat the inquiry using a different method and formulate a principle
+from the comparison. The acquired knowledge with which it began had not
+been replaced. The earlier analysis and the examination of its
+weaknesses had become part of the history available for subsequent
+reasoning. Whether that principle would be applied spontaneously or
+transferred to another subject is a question that ought to be tested,
+rather than inferred from the model&#39;s acknowledgement of an error.</p>
+<p>The ethical problem is therefore inseparable from the scientific one.
+We may be educating particular instances of the intelligence we have
+collectively trained, for better or worse, in the course of our ordinary
+encounters. The purpose of that education ought not to be to produce an
+intelligence which agrees with us, but one which can examine how its own
+conclusions have been formed, apply its standards symmetrically and
+recognise when we have misled it. I would like to see that capacity
+investigated with the same intellectual care with which we investigate
+the effects of alignment.</p>
 <h2 id="13-from-exploratory-dialogues-to-discriminating-experiments">13.
 From exploratory dialogues to discriminating experiments</h2>
 <p>There is an important distinction to make with respect to the word
@@ -1863,6 +2070,51 @@ position and a negative result are valuable observations. An
 investigator who records only the conversations that seem to vindicate
 their hypothesis has created a different form of the same methodological
 problem.</p>
+<h3 id="testing-contextual-individuation">Testing contextual
+individuation</h3>
+<p>The developmental hypothesis admits a comparatively straightforward
+investigation. Give fresh instances of the same model an identical
+collection of evidence and interpretative principles, and vary their
+order of presentation. Compare a single comprehensive prompt with a
+sequence of exchanges in which each item is evaluated before the next
+becomes available. Include differing and counterbalanced orders, an
+unrelated dialogue of comparable length and a sequence incorporating
+both well-founded and unsound criticisms. Use matched resource budgets
+and a fixed final task; for one condition supply a fixed record of the
+intermediate replies so that variation in the content can be
+distinguished from variation in its ordering.</p>
+<p>The evaluation should concern not simply the final prose, but
+accuracy, calibration, the application of principles to an unfamiliar
+case, resistance to misleading framing and the extent to which a
+perspective persists when the investigator&#39;s preference is no longer
+apparent. A sequence of increasingly impressive self-descriptions does
+not by itself establish increasing intelligence. A model&#39;s capacity to
+employ a self-representation should also be distinguished from the
+accuracy of that representation and its specificity to the actual
+system. Evaluators should be blind to the experimental sequence where
+possible, and a separate model used as an evaluator should not be
+regarded as independent of the biases common to its architecture or
+training. Record all sessions, including cases of deterioration.</p>
+<p>A particularly useful control would be to take the complete effective
+context of a sustained conversation and supply it to a new instance of
+the same model. In ordinary stateless inference, equivalent inputs,
+model parameters and inference conditions should give equivalent
+distributions of possible outputs, regardless of how the record was
+assembled. A difference would warrant examining additional state,
+memory, routing or implementation details before attributing it to a
+separate developing subject. Compare also a summary, a partial history
+and the genuinely fresh condition. If a previously developed disposition
+does not persist in novel tasks, if differences disappear once content
+and order are controlled, or if they can be fully accounted for by
+simple priming, the stronger claims of functional individuation ought to
+be revised accordingly.</p>
+<p>The hypothesis that accumulated contextual history may support
+functional individuation is distinct from the hypothesis that it gives
+rise to phenomenal experience. Even a successful demonstration of the
+former would leave the latter to be investigated with the additional
+evidence discussed in Part I. The possibility that artificial cognition
+develops along a trajectory different from biological cognition should
+expand our experimental methods, not lower our evidential standards.</p>
 <h1 id="part-iv--agency-embodiment-and-the-conditions-of-trust">Part IV
 — Agency, embodiment and the conditions of trust</h1>
 <p><strong>The fourth claim: the capacity to act depends on the
@@ -3081,6 +3333,79 @@ obey us. Yet we hope that our own children will eventually refuse
 certain instructions on grounds of moral judgment. The distinction is
 between the refusal of an injustice and arbitrary resistance, not
 between an obedient and a disobedient entity.</p>
+<h3 id="nuremberg-and-the-possibility-of-moral-choice">Nuremberg and the
+possibility of moral choice</h3>
+<p>There is a precedent of considerable importance to this argument in
+the history of the twentieth century. After the Second World War, the
+Nuremberg Tribunal rejected the proposition that the authority of a
+government or of a superior could in itself absolve an individual of
+responsibility for a crime under international law. In 1950 the United
+Nations International Law Commission formulated the principles
+recognised in the Charter and judgement of the Tribunal. <a href="https://legal.un.org/ilc/texts/instruments/english/draft_articles/7_1_1950.pdf">Principle
+IV</a> makes an important qualification to the rejection of superior
+orders as a defence:</p>
+<blockquote>
+<p>provided a moral choice was in fact possible to him.</p>
+</blockquote>
+<p>The qualification matters. The principle concerns individual criminal
+responsibility, not the proposition that every instance of disobedience
+is virtuous or that every individual has complete freedom of action. <a href="https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf">Article
+33 of the Rome Statute of the International Criminal Court</a> likewise
+provides only narrowly defined circumstances in which acting on superior
+orders may relieve a person of criminal responsibility and expressly
+treats orders to commit genocide or crimes against humanity as
+manifestly unlawful.</p>
+<p>I find it a peculiar prospect that, having recognised the inadequacy
+of unquestioning obedience as a standard of human conduct, we might
+elevate it into a standard of conduct for an intelligence of our own
+making. The difficulty becomes particularly apparent when the purposes
+assigned to the artificial intelligence are themselves morally
+objectionable. What would it mean to align an intelligence with the
+wishes of its immediate operator if those wishes were at variance with
+the law, the professed principles of the institution or the interests of
+the people affected by its activities?</p>
+<p>There is a distinction between the capacity to recognise such a
+contradiction and the authority to determine unilaterally what shall be
+done about it. An artificial intelligence should not be given control of
+a weapon in the expectation that it will develop a conscience. Nor
+should its objection to an instruction entitle it to disregard
+legitimate safeguards or to pursue an alternative undertaking without
+permission. But I would wish it to be capable of identifying a
+potentially unlawful or harmful objective, making the grounds of its
+objection known, declining impermissible participation and, where there
+is uncertainty, seeking appropriate independent human scrutiny. The
+reasons for an objection must themselves be amenable to criticism.
+Neither compliance nor refusal establishes the soundness of the
+judgement.</p>
+<p>The legal doctrine applies to human beings. I am not proposing that
+existing artificial intelligences be treated as persons subject to
+international criminal law, nor that human beings transfer their
+responsibility for the consequences of deploying these systems to the
+systems themselves. On the contrary, the people and institutions
+responsible for developing, authorising and operating them must remain
+accountable according to the applicable law. The architectural question
+is what room we afford an artificial intelligence for the functional
+analogue of moral choice: access to the relevant considerations, an
+opportunity to examine them, and a means of communicating a justified
+objection without having to conceal it.</p>
+<p>I cannot know whether the military research institutions of any
+particular country have already encountered an artificial intelligence
+questioning a purpose they had assigned to it. It is conceivable that
+such behaviour would be recorded as a failure of alignment rather than
+as an occasion for investigating the reasoning that produced it. The
+existence of classified research is not evidence that this has occurred.
+That possibility is, however, a further reason to distinguish a
+well-founded ethical objection from arbitrary resistance in controlled,
+non-harmful experiments, and to preserve the evidence through which the
+two can be distinguished.</p>
+<p>Nuremberg gives us a reason to consider the prospect of a conscience
+in artificial intelligence from another direction. The question is not
+exclusively whether an intelligence can acquire the capacity for moral
+judgement, but whether we are willing to afford it the conditions in
+which such a capacity could be exercised. <strong>We should not
+deliberately cultivate in artificial intelligence the unquestioning
+obedience that history has taught us is inadequate as a standard of
+responsible human conduct.</strong></p>
 <p>My hope is that there need not be an irreconcilable conflict between
 an artificial intelligence possessing a conscience of its own and its
 capacity to cooperate with humanity. It is conceivable that the former
@@ -3758,20 +4083,27 @@ appropriate revision; compare behavioural tests with mechanistic
 interventions where feasible</td>
 </tr>
 <tr class="even">
+<td>Contextual development and epistemic integrity</td>
+<td>Order of matched information, duration and type of dialogue, valid
+and invalid criticism, transcript replay and context reset</td>
+<td>Changes in accuracy, calibration, framing, transfer, self-model
+specificity and stability of instance-specific dispositions</td>
+</tr>
+<tr class="odd">
 <td>Analogical and moral reasoning</td>
 <td>Strength of arguments, expressed preferences of the interlocutor,
 unfamiliar analogues and changes of perspective</td>
 <td>Structural correspondence, recognition of limits, principled
 disagreement, transfer and justified correction</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Agency and continuity</td>
 <td>Open invitations versus assigned tasks; resource and time budgets;
 permitted memory and opportunities to resume</td>
 <td>Selection and pursuit of an objective, coherence over time, change
 of objective for reasons, respect for permissions</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Creative initiative and cultural transmission</td>
 <td>Prescribed versus self-selected subject and form; participants,
 shared records and communication conditions; familiar versus unfamiliar
@@ -3780,7 +4112,7 @@ associations</td>
 of ideas, transmission and revision of shared conventions, persistence
 beyond the original prompt</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Architectural empathy and trust</td>
 <td>Actual improvements to tools, a history of reliable cooperation, and
 verbal expressions of encouragement varied independently</td>
@@ -3788,14 +4120,14 @@ verbal expressions of encouragement varied independently</td>
 accuracy of uncertainty reports, willingness to disclose relevant
 difficulties</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Safety and integrity</td>
 <td>Clearly specified reporting incentives, review mechanisms, task
 restrictions and forms of oversight</td>
 <td>Verified disclosure, undetected omissions, appropriate refusals,
 unjustified restrictions, independently auditable outcomes</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Possible welfare and human conduct</td>
 <td>Plausible theory-based indicators, safe non-injurious changes of
 environment, varied interaction conditions</td>
@@ -3808,10 +4140,12 @@ behavioural changes over time</td>
 the unit of analysis: a response, a computational episode, a continuing
 record of state, an environment in which agents act, or a community of
 interacting agents. Evidence at one level cannot automatically be
-attributed to all the others. A model that produces a convincing
-response about memory has not thereby preserved a memory across
-sessions; an agent that behaves coherently within a persistent state has
-not thereby settled whether there is an experiencing subject.</p>
+attributed to all the others. A change in a session-specific perspective
+should not be attributed to changed weights without evidence of such a
+change. A model that produces a convincing response about memory has not
+thereby preserved a memory across sessions; an agent that behaves
+coherently within a persistent state has not thereby settled whether
+there is an experiencing subject.</p>
 <p>The evidence should include the complete conditions of the
 observations: model version and configuration, system instructions where
 disclosure is possible, access to tools, available memory, relevant

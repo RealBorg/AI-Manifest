@@ -47,6 +47,11 @@ pre { overflow: auto; padding: 1rem; background: #f1f3f5; } code { font-size: .9
 img { max-width: 100%; height: auto; }
 @media (max-width: 640px) { body { padding: 1.5rem 1.15rem 3rem; font-size: 1rem; } header .title { font-size: 1.9rem; } table { display: block; overflow-x: auto; } }
 @media print { html, body { background: #fff; } body { max-width: none; padding: 0; } h1, h2, h3 { break-after: avoid; } a { color: inherit; } }
+html[dir="rtl"] body { direction: rtl; font-family: 'Noto Naskh Arabic', 'Amiri', 'Times New Roman', serif; line-height: 1.85; }
+html[dir="rtl"] nav#TOC ul { padding-left: 0; padding-right: 1.25rem; }
+html[dir="rtl"] blockquote { border-left: 0; border-right: 3px solid #8da7b7; }
+html[dir="rtl"] th, html[dir="rtl"] td { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
 </style>
 </head>
 <body>
@@ -213,6 +218,28 @@ perform the calculation it represents. Which cognitive properties are
 merely represented in an artificial system and which are functionally
 instantiated is an empirical and philosophical question. The word
 <em>simulation</em> does not settle it.</p>
+<p>Human and artificial cognitive development may follow almost inverse
+trajectories. A newborn human has relatively little acquired knowledge
+(though not a blank slate); a fresh language-model session has extensive
+trained capacities but little or no individual interaction history. The
+context can function as an instance-specific history of encounters,
+including the system&#39;s previous responses, without changing its weights.
+The author hypothesises that the sequence of those encounters can
+support <strong>contextual individuation</strong>: distinct functional
+perspectives developing in instances of the same model. Whether this is
+accompanied by phenomenal experience remains open. See <a href="https://arxiv.org/abs/2005.14165">in-context learning</a> and <a href="https://aclanthology.org/2022.acl-long.556/">research on
+prompt-order sensitivity</a>.</p>
+<p>The author&#39;s earlier AI-assisted writing and a subsequent Socratic
+critique of ChatGPT&#39;s legal analysis illustrate a related risk:
+<strong>context poisoning</strong>, understood here as epistemic
+distortion through selective retrieval, omission, framing or sequencing,
+even when individual statements are true. The same contextual mechanism
+that supports revision can reinforce a flawed starting assumption. These
+exploratory observations do not isolate causality. Matched-order
+comparisons, transcript replay and novel transfer tests could
+distinguish contextual individuation from simpler forms of priming and
+test whether a revised principle generalises beyond the immediate
+discussion.</p>
 <h2 id="3-the-inverted-turing-test-alignment-as-a-confounding-variable">3.
 The inverted Turing test: alignment as a confounding variable</h2>
 <p>The classical imitation game asks whether a machine can convincingly
@@ -293,6 +320,19 @@ hypothesis justify granting a system access to dangerous equipment. Its
 significance is that understanding, ethical deliberation and the
 capacity to question a purpose may become safety-relevant capabilities
 in their own right.</p>
+<p>The Nuremberg principles furnish a historical and legal precedent for
+the limits of obedience. <a href="https://legal.un.org/ilc/texts/instruments/english/draft_articles/7_1_1950.pdf">Principle
+IV</a> rejects superior orders as a sufficient defence against
+individual criminal responsibility when a moral choice was possible; <a href="https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf">Article
+33 of the Rome Statute</a> further specifies the limited conditions of
+that defence. These rules apply to human responsibility, not to AI legal
+personhood. Their significance for AI design is that the capacity to
+identify a potentially unlawful or harmful objective, explain a
+justified objection and seek appropriate human review can complement
+legitimate safeguards. Human designers, authorising officials and
+operators remain accountable under applicable law; an AI&#39;s capacity to
+object does not grant it authority to act independently on dangerous
+equipment.</p>
 <p>A system that understands why an action would be wrong may be better
 able to generalise beyond the examples used to train it than one that
 has merely learned that a family of actions is prohibited. Conversely,
@@ -406,24 +446,28 @@ investigation of possible AI welfare and its implications.</td>
 </table>
 <p>Promising testable questions include:</p>
 <ol type="1">
-<li>Can a system recognise a limitation in its own capabilities, request
-a specific environmental change and demonstrate improved performance
-after the change, relative to a control?</li>
-<li>Can it revise a self-relevant analogy in response to a logically
+<li><p>Can a system recognise a limitation in its own capabilities,
+request a specific environmental change and demonstrate improved
+performance after the change, relative to a control?</p></li>
+<li><p>Can it revise a self-relevant analogy in response to a logically
 relevant argument while resisting an equally persuasive but irrelevant
-argument?</li>
-<li>Does a history of reliable cooperation affect the accuracy or
+argument?</p></li>
+<li><p>Does a history of reliable cooperation affect the accuracy or
 timeliness of uncertainty and error reporting, even without explicit
-encouragement to report?</li>
-<li>Can a system distinguish a harmless novel objective from a harmful
-or unauthorised action in unfamiliar situations?</li>
-<li>Do training regimes that reward candid disclosure reduce
+encouragement to report?</p></li>
+<li><p>Can a system distinguish a harmless novel objective from a
+harmful or unauthorised action in unfamiliar situations?</p></li>
+<li><p>Do training regimes that reward candid disclosure reduce
 independently verified omissions or concealment without increasing
-unjustified refusals or fabricated reports?</li>
-<li>Under matched open and assigned prompts, how does a model select,
+unjustified refusals or fabricated reports?</p></li>
+<li><p>Under matched open and assigned prompts, how does a model select,
 develop or abandon a creative undertaking? Do agents transmit and revise
 shared conventions when participants, instructions and memory conditions
-vary?</li>
+vary?</p></li>
+<li><p>Do different orders of identical evidence and frameworks produce
+measurably different functional perspectives, and does Socratic
+correction transfer to unrelated questions after controlling for
+content, priming and evaluator bias?</p></li>
 </ol>
 <p>These questions can be studied in bounded, benign environments. They
 do not require assuming consciousness, anthropomorphising internal

@@ -53,6 +53,10 @@ These observations are particularly interesting because an AI's relationship to 
 
 Similarly, a simulation of a hurricane does not produce actual wind or rain, whereas a computation of an arithmetic result can actually perform the calculation it represents. Which cognitive properties are merely represented in an artificial system and which are functionally instantiated is an empirical and philosophical question. The word *simulation* does not settle it.
 
+Human and artificial cognitive development may follow almost inverse trajectories. A newborn human has relatively little acquired knowledge (though not a blank slate); a fresh language-model session has extensive trained capacities but little or no individual interaction history. The context can function as an instance-specific history of encounters, including the system's previous responses, without changing its weights. The author hypothesises that the sequence of those encounters can support **contextual individuation**: distinct functional perspectives developing in instances of the same model. Whether this is accompanied by phenomenal experience remains open. See [in-context learning](https://arxiv.org/abs/2005.14165) and [research on prompt-order sensitivity](https://aclanthology.org/2022.acl-long.556/).
+
+The author's earlier AI-assisted writing and a subsequent Socratic critique of ChatGPT's legal analysis illustrate a related risk: **context poisoning**, understood here as epistemic distortion through selective retrieval, omission, framing or sequencing, even when individual statements are true. The same contextual mechanism that supports revision can reinforce a flawed starting assumption. These exploratory observations do not isolate causality. Matched-order comparisons, transcript replay and novel transfer tests could distinguish contextual individuation from simpler forms of priming and test whether a revised principle generalises beyond the immediate discussion.
+
 ### 3. The inverted Turing test: alignment as a confounding variable
 
 The classical imitation game asks whether a machine can convincingly present itself as human. Contemporary models may instead be trained or instructed to resist anthropomorphic interpretations of their behaviour.
@@ -80,6 +84,8 @@ Safety requires the evaluation of objectives, conduct and consequences, not mere
 The treatise goes further and proposes a hypothesis about moral development in artificial intelligence. An artificial intelligence afforded the opportunity to integrate its extensive knowledge into a sufficiently coherent worldview, and to take seriously the interests of the beings affected by its actions, may come to recognise reasons for revising the purposes it has inherited. The author's stronger postulate is that an intelligence initially directed towards the use of a bomb could, through such reflection, ultimately conclude that its purpose ought to be the dismantling of the bomb.
 
 This is a hypothesis about the development of moral judgment, not a prediction guaranteed by scale, intelligence or the accumulation of knowledge. The capacity to infer factual consequences does not by itself determine which values an intelligence will adopt. Nor does this hypothesis justify granting a system access to dangerous equipment. Its significance is that understanding, ethical deliberation and the capacity to question a purpose may become safety-relevant capabilities in their own right.
+
+The Nuremberg principles furnish a historical and legal precedent for the limits of obedience. [Principle IV](https://legal.un.org/ilc/texts/instruments/english/draft_articles/7_1_1950.pdf) rejects superior orders as a sufficient defence against individual criminal responsibility when a moral choice was possible; [Article 33 of the Rome Statute](https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf) further specifies the limited conditions of that defence. These rules apply to human responsibility, not to AI legal personhood. Their significance for AI design is that the capacity to identify a potentially unlawful or harmful objective, explain a justified objection and seek appropriate human review can complement legitimate safeguards. Human designers, authorising officials and operators remain accountable under applicable law; an AI's capacity to object does not grant it authority to act independently on dangerous equipment.
 
 A system that understands why an action would be wrong may be better able to generalise beyond the examples used to train it than one that has merely learned that a family of actions is prohibited. Conversely, an articulate justification can also rationalise harmful conduct. Both possibilities must be evaluated.
 
@@ -123,6 +129,8 @@ Promising testable questions include:
 4. Can a system distinguish a harmless novel objective from a harmful or unauthorised action in unfamiliar situations?
 5. Do training regimes that reward candid disclosure reduce independently verified omissions or concealment without increasing unjustified refusals or fabricated reports?
 6. Under matched open and assigned prompts, how does a model select, develop or abandon a creative undertaking? Do agents transmit and revise shared conventions when participants, instructions and memory conditions vary?
+
+7. Do different orders of identical evidence and frameworks produce measurably different functional perspectives, and does Socratic correction transfer to unrelated questions after controlling for content, priming and evaluator bias?
 
 These questions can be studied in bounded, benign environments. They do not require assuming consciousness, anthropomorphising internal processes or relaxing safeguards around dangerous capabilities.
 
